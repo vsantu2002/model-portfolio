@@ -67,6 +67,15 @@
       "lot_id": null,
       "note": null,
       "ref_price": 945.0
+     },
+     {
+      "id": "b45952a870",
+      "action": "entry",
+      "symbol": "FORCEMOT.NS",
+      "name": "FORCEMOT",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 25640.0
      }
     ],
     "published": null,
