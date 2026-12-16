@@ -58,6 +58,15 @@
       "lot_id": "195cbddc42",
       "note": null,
       "ref_price": null
+     },
+     {
+      "id": "3cd5c9fdd0",
+      "action": "entry",
+      "symbol": "NAVINFLUOR.NS",
+      "name": "NAVINFLUOR",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 11689.0
      }
     ],
     "published": null,
