@@ -87,8 +87,81 @@
       "ref_price": 182.3
      }
     ],
-    "published": null,
-    "published_at": null
+    "published": [
+     {
+      "id": "7dd84c8222",
+      "action": "exit",
+      "symbol": "ENTERO.NS",
+      "name": "Entero Healthcare Solutions Ltd",
+      "lot_id": "2c402062bb",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "d8121ce0f5",
+      "action": "exit",
+      "symbol": "EMCURE.NS",
+      "name": "EMCURE",
+      "lot_id": "0f5101caef",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "0c518095bc",
+      "action": "exit",
+      "symbol": "PRINCEPIPE.NS",
+      "name": "PRINCEPIPE",
+      "lot_id": "4e2a2185b9",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "081cbda0ce",
+      "action": "exit",
+      "symbol": "SAREGAMA.NS",
+      "name": "SAREGAMA",
+      "lot_id": "195cbddc42",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "3cd5c9fdd0",
+      "action": "entry",
+      "symbol": "NAVINFLUOR.NS",
+      "name": "NAVINFLUOR",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 11689.0
+     },
+     {
+      "id": "c50b5ffffc",
+      "action": "entry",
+      "symbol": "TECHM.NS",
+      "name": "TECHM",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 945.0
+     },
+     {
+      "id": "b45952a870",
+      "action": "entry",
+      "symbol": "FORCEMOT.NS",
+      "name": "FORCEMOT",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 25640.0
+     },
+     {
+      "id": "1230950604",
+      "action": "entry",
+      "symbol": "SAMBHV.NS",
+      "name": "SAMBHV",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 182.3
+     }
+    ],
+    "published_at": "16 Dec 2026 16:45"
    },
    "last_execution": {
     "date": "2026-11-19",
