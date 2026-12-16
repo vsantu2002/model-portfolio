@@ -24,15 +24,6 @@
       "ref_price": 25640.0
      },
      {
-      "id": "3c1f07f980",
-      "action": "entry",
-      "symbol": "NAVIN.NS",
-      "name": "NAVIN",
-      "lot_id": null,
-      "note": null,
-      "ref_price": null
-     },
-     {
       "id": "fd6df31ab9",
       "action": "entry",
       "symbol": "FLOURINE.NS",
