@@ -67,6 +67,15 @@
       "lot_id": null,
       "note": null,
       "ref_price": 11689.0
+     },
+     {
+      "id": "c50b5ffffc",
+      "action": "entry",
+      "symbol": "TECHM.NS",
+      "name": "TECHM",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 945.0
      }
     ],
     "published": null,
