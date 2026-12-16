@@ -22,6 +22,42 @@
       "lot_id": null,
       "note": null,
       "ref_price": 25640.0
+     },
+     {
+      "id": "7dd84c8222",
+      "action": "exit",
+      "symbol": "ENTERO.NS",
+      "name": "Entero Healthcare Solutions Ltd",
+      "lot_id": "2c402062bb",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "d8121ce0f5",
+      "action": "exit",
+      "symbol": "EMCURE.NS",
+      "name": "EMCURE",
+      "lot_id": "0f5101caef",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "0c518095bc",
+      "action": "exit",
+      "symbol": "PRINCEPIPE.NS",
+      "name": "PRINCEPIPE",
+      "lot_id": "4e2a2185b9",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "081cbda0ce",
+      "action": "exit",
+      "symbol": "SAREGAMA.NS",
+      "name": "SAREGAMA",
+      "lot_id": "195cbddc42",
+      "note": null,
+      "ref_price": null
      }
     ],
     "published": null,
