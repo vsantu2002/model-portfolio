@@ -12,188 +12,60 @@
    },
    "telegram_chat_id": -1002707776358,
    "telegram_chat_title": "10X Club in 10Y",
-   "plan": {
-    "items": [
-     {
-      "id": "7dd84c8222",
-      "action": "exit",
-      "symbol": "ENTERO.NS",
-      "name": "Entero Healthcare Solutions Ltd",
-      "lot_id": "2c402062bb",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "d8121ce0f5",
-      "action": "exit",
-      "symbol": "EMCURE.NS",
-      "name": "EMCURE",
-      "lot_id": "0f5101caef",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "0c518095bc",
-      "action": "exit",
-      "symbol": "PRINCEPIPE.NS",
-      "name": "PRINCEPIPE",
-      "lot_id": "4e2a2185b9",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "081cbda0ce",
-      "action": "exit",
-      "symbol": "SAREGAMA.NS",
-      "name": "SAREGAMA",
-      "lot_id": "195cbddc42",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "3cd5c9fdd0",
-      "action": "entry",
-      "symbol": "NAVINFLUOR.NS",
-      "name": "NAVINFLUOR",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 11689.0
-     },
-     {
-      "id": "c50b5ffffc",
-      "action": "entry",
-      "symbol": "TECHM.NS",
-      "name": "TECHM",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 945.0
-     },
-     {
-      "id": "b45952a870",
-      "action": "entry",
-      "symbol": "FORCEMOT.NS",
-      "name": "FORCEMOT",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 25640.0
-     },
-     {
-      "id": "1230950604",
-      "action": "entry",
-      "symbol": "SAMBHV.NS",
-      "name": "SAMBHV",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 182.3
-     }
-    ],
-    "published": [
-     {
-      "id": "7dd84c8222",
-      "action": "exit",
-      "symbol": "ENTERO.NS",
-      "name": "Entero Healthcare Solutions Ltd",
-      "lot_id": "2c402062bb",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "d8121ce0f5",
-      "action": "exit",
-      "symbol": "EMCURE.NS",
-      "name": "EMCURE",
-      "lot_id": "0f5101caef",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "0c518095bc",
-      "action": "exit",
-      "symbol": "PRINCEPIPE.NS",
-      "name": "PRINCEPIPE",
-      "lot_id": "4e2a2185b9",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "081cbda0ce",
-      "action": "exit",
-      "symbol": "SAREGAMA.NS",
-      "name": "SAREGAMA",
-      "lot_id": "195cbddc42",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "3cd5c9fdd0",
-      "action": "entry",
-      "symbol": "NAVINFLUOR.NS",
-      "name": "NAVINFLUOR",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 11689.0
-     },
-     {
-      "id": "c50b5ffffc",
-      "action": "entry",
-      "symbol": "TECHM.NS",
-      "name": "TECHM",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 945.0
-     },
-     {
-      "id": "b45952a870",
-      "action": "entry",
-      "symbol": "FORCEMOT.NS",
-      "name": "FORCEMOT",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 25640.0
-     },
-     {
-      "id": "1230950604",
-      "action": "entry",
-      "symbol": "SAMBHV.NS",
-      "name": "SAMBHV",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 182.3
-     }
-    ],
-    "published_at": "16 Dec 2026 16:45"
-   },
+   "plan": null,
    "last_execution": {
-    "date": "2026-11-19",
+    "date": "2026-12-17",
     "exits": [
      {
-      "symbol": "INDSWFTLAB.NS",
-      "price": 329.5,
-      "qty": 302.0,
-      "pnl_pct": -0.302571860816947
+      "symbol": "ENTERO.NS",
+      "price": 1703.0,
+      "qty": 55.0,
+      "pnl_pct": -5.755395683453235
      },
      {
-      "symbol": "SBCL.NS",
-      "price": 955.2,
-      "qty": 97.0,
-      "pnl_pct": -7.656612529002327
+      "symbol": "EMCURE.NS",
+      "price": 2162.9,
+      "qty": 43.0,
+      "pnl_pct": -6.988045067515269
+     },
+     {
+      "symbol": "PRINCEPIPE.NS",
+      "price": 255.0,
+      "qty": 316.0,
+      "pnl_pct": -19.53297570211423
+     },
+     {
+      "symbol": "SAREGAMA.NS",
+      "price": 541.25,
+      "qty": 154.0,
+      "pnl_pct": -16.928861944593653
      }
     ],
     "entries": [
      {
-      "symbol": "EMCURE.NS",
-      "price": 2325.4,
-      "qty": 43.0
+      "symbol": "NAVINFLUOR.NS",
+      "price": 11742.0,
+      "qty": 9.0
      },
      {
-      "symbol": "ASAHIINDIA.NS",
-      "price": 1167.0,
-      "qty": 86.0
+      "symbol": "TECHM.NS",
+      "price": 941.0,
+      "qty": 106.0
+     },
+     {
+      "symbol": "FORCEMOT.NS",
+      "price": 25720.0,
+      "qty": 4.0
+     },
+     {
+      "symbol": "SAMBHV.NS",
+      "price": 182.88,
+      "qty": 547.0
      }
     ],
     "replaced": [],
     "skipped": [],
-    "sent_at": "19 Nov 2026 09:48"
+    "sent_at": null
    },
    "app_url": "https://alpha-mi20.streamlit.app/",
    "last_no_change": "09 Dec 2026 16:10"
@@ -306,8 +178,8 @@
    "entry_date": "2026-09-03",
    "entry_price": 1807.0,
    "qty": 55.0,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-17",
+   "exit_price": 1703.0,
    "commission": 0.0,
    "manual_price": null,
    "comment": ""
@@ -1692,8 +1564,8 @@
    "entry_date": "2026-11-05",
    "entry_price": 651.55,
    "qty": 154.0,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-17",
+   "exit_price": 541.25,
    "commission": 0.0,
    "manual_price": null,
    "comment": null
@@ -1734,8 +1606,8 @@
    "entry_date": "2026-11-12",
    "entry_price": 316.9,
    "qty": 316.0,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-17",
+   "exit_price": 255.0,
    "commission": 0.0,
    "manual_price": null,
    "comment": null
@@ -1762,8 +1634,8 @@
    "entry_date": "2026-11-19",
    "entry_price": 2325.4,
    "qty": 43.0,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-17",
+   "exit_price": 2162.9,
    "commission": 0.0,
    "manual_price": null,
    "comment": null
@@ -2882,6 +2754,62 @@
    "entry_date": "2026-12-01",
    "entry_price": 255.65,
    "qty": 19.56,
+   "exit_date": null,
+   "exit_price": null,
+   "commission": 0.0,
+   "manual_price": null,
+   "comment": null
+  },
+  {
+   "id": "2112daf37d",
+   "portfolio": "Mi20",
+   "symbol": "NAVINFLUOR.NS",
+   "name": "NAVINFLUOR",
+   "entry_date": "2026-12-17",
+   "entry_price": 11742.0,
+   "qty": 9.0,
+   "exit_date": null,
+   "exit_price": null,
+   "commission": 0.0,
+   "manual_price": null,
+   "comment": null
+  },
+  {
+   "id": "c10cf20437",
+   "portfolio": "Mi20",
+   "symbol": "TECHM.NS",
+   "name": "TECHM",
+   "entry_date": "2026-12-17",
+   "entry_price": 941.0,
+   "qty": 106.0,
+   "exit_date": null,
+   "exit_price": null,
+   "commission": 0.0,
+   "manual_price": null,
+   "comment": null
+  },
+  {
+   "id": "f32967bdf7",
+   "portfolio": "Mi20",
+   "symbol": "FORCEMOT.NS",
+   "name": "FORCEMOT",
+   "entry_date": "2026-12-17",
+   "entry_price": 25720.0,
+   "qty": 4.0,
+   "exit_date": null,
+   "exit_price": null,
+   "commission": 0.0,
+   "manual_price": null,
+   "comment": null
+  },
+  {
+   "id": "91c6bad0b8",
+   "portfolio": "Mi20",
+   "symbol": "SAMBHV.NS",
+   "name": "SAMBHV",
+   "entry_date": "2026-12-17",
+   "entry_price": 182.88,
+   "qty": 547.0,
    "exit_date": null,
    "exit_price": null,
    "commission": 0.0,
