@@ -311,6 +311,44 @@ def stats(eq: pd.DataFrame, closed: pd.DataFrame, bench: pd.DataFrame, capital: 
     return s
 
 
+def xirr(lots: pd.DataFrame, last: dict, asof) -> float | None:
+    """Annualised return on the money actually invested (XIRR), in %. Each buy
+    is money out on its entry date, each sale money in on its exit date (after
+    commission, as in the P&L), and open positions count at the latest price on
+    `asof`. Unlike CAGR on capital, idle cash is left out."""
+    asof = pd.Timestamp(asof).normalize()
+    flows = []
+    for r in lots.itertuples():
+        flows.append((pd.Timestamp(r.entry_date), -r.e_px * r.q))
+        if r.is_open:
+            p = last.get(r.symbol)
+            if p is None or pd.isna(p):
+                return None
+            flows.append((asof, p * r.q))
+        else:
+            flows.append((pd.Timestamp(r.exit_date), r.x_px * r.q - (r.commission or 0.0)))
+    if not flows:
+        return None
+    t0 = min(d for d, _ in flows)
+    ts = [((d - t0).days / 365.0, a) for d, a in flows]
+    if not (any(a < 0 for _, a in ts) and any(a > 0 for _, a in ts)):
+        return None
+
+    def npv(rate):
+        return sum(a / (1 + rate) ** t for t, a in ts)
+
+    lo, hi = -0.99, 10.0
+    if npv(lo) * npv(hi) > 0:
+        return None
+    for _ in range(200):                       # bisection: slow but never diverges
+        mid = (lo + hi) / 2
+        if npv(lo) * npv(mid) <= 0:
+            hi = mid
+        else:
+            lo = mid
+    return (lo + hi) / 2 * 100
+
+
 def monthly_returns(eq: pd.DataFrame, capital: float) -> pd.DataFrame:
     """Month-on-month change in portfolio value. The first month starts from
     the starting capital, and "Year" compounds the months (year-end value /

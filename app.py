@@ -182,6 +182,8 @@ KPI_CSS = """<style>
 .kpi-v{font-size:clamp(1.15rem,1.9vw,1.65rem);font-weight:600;line-height:1.25;overflow-wrap:anywhere}
 .kpi-s{font-size:.8rem;margin-top:3px;opacity:.8;overflow-wrap:anywhere}
 .kpi-s.pos,.kpi-v.pos{color:#2a78d6;opacity:1}.kpi-s.neg,.kpi-v.neg{color:#e34948;opacity:1}
+.kpi-grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:640px){.kpi-grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .bench-h{font-size:1.05rem;font-weight:600;margin:6px 0 6px}
 .kpi.bm{border-width:2px}
 .kpi.bm.pos{border-color:rgba(42,120,214,.55);background:rgba(42,120,214,.07)}
@@ -190,7 +192,7 @@ KPI_CSS = """<style>
 </style>"""
 
 
-def kpis(cards):
+def kpis(cards, cols=None):
     """cards: list of (label, value, sub, tone, tooltip). A CSS grid that wraps to
     as many rows as the screen needs, so no value is ever cut off (st.metric
     truncates long values with '…' on narrower screens)."""
@@ -207,7 +209,8 @@ def kpis(cards):
         sub_html = f'<div class="kpi-s {tone or ""}">{html.escape(sub)}</div>' if sub else ""
         cells.append(f'<div class="kpi {extra}"{t}><div class="kpi-l">{html.escape(label)}{" ⓘ" if tip else ""}</div>'
                      f'<div class="kpi-v {v_tone}">{html.escape(value)}</div>{sub_html}</div>')
-    st.markdown(KPI_CSS + '<div class="kpi-grid">' + "".join(cells) + "</div>", unsafe_allow_html=True)
+    g = f" g{cols}" if cols else ""
+    st.markdown(KPI_CSS + f'<div class="kpi-grid{g}">' + "".join(cells) + "</div>", unsafe_allow_html=True)
 
 
 def tone(v):
@@ -385,6 +388,9 @@ if have_lots:
         st.warning("No market price found for: " + ", ".join(open_missing)
                    + ". Using manual price if set (Manage → Edit lots), otherwise entry price.")
     px_date = closes.index.max() if not closes.empty else None
+    # XIRR on the same rule as CAGR: shown once the record is 3+ months long
+    s["xirr_pct"] = (core.xirr(lots, last, px_date if px_date is not None else eq.index[-1])
+                     if s["cagr_pct"] is not None else None)
     if px_date is not None:
         st.caption(f"{price_label(pd.Timestamp(px_date), cur)} · "
                    f"tracking since {s['since'].strftime('%d %b %Y')}")
@@ -407,12 +413,17 @@ with tabs[0]:
              tone(s["total_return_pct"]), None),
             ("Total P&L", money(s["total_pnl"], cur),
              f"Realised {money(s['realised'], cur)} · Open {money(s['unrealised'], cur)}", "", None),
-            ("CAGR", pct(s["cagr_pct"]) if s["cagr_pct"] is not None else "—", "annualised", "",
-             "Compound annual growth since the first entry. Shown once the record is 3+ months long."),
-            ("Max drawdown", pct(s["max_dd_pct"]), f"now {pct(s['current_dd_pct'])}", "", None),
             ("Win rate", pct(s.get("win_rate_pct"), signed=False) if s.get("n_closed") else "—",
              f"{s.get('n_closed', 0)} closed trades", "", None),
-        ])
+            ("CAGR", pct(s["cagr_pct"]) if s["cagr_pct"] is not None else "—", "annualised, on full capital", "",
+             "Compound annual growth of the whole capital since the first entry, idle cash included. "
+             "Shown once the record is 3+ months long."),
+            ("XIRR", pct(s.get("xirr_pct")) if s.get("xirr_pct") is not None else "—",
+             "annualised, on money invested", "",
+             "Annualised return on the money actually in stocks, by the date of each buy and sale. "
+             "Higher than CAGR when slots sit empty, because idle cash is left out."),
+            ("Max drawdown", pct(s["max_dd_pct"]), f"now {pct(s['current_dd_pct'])}", "", None),
+        ], cols=3)
 
         if s["bench"]:
             st.markdown('<div class="bench-h">How we did vs the market (same period)</div>',
