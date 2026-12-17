@@ -224,6 +224,8 @@ def style_line_chart(fig, y_title):
     return fig
 
 
+# Decimal places for equal-weight quantities: US brokers trade fractional shares.
+QTY_DP = {"INR": 0, "USD": 2}
 MARKET_HOURS = {"INR": ("Asia/Kolkata", (9, 15), (15, 30)), "USD": ("America/New_York", (9, 30), (16, 0))}
 
 
@@ -841,7 +843,7 @@ if editing:
                                 sym_x = txt(r["Stock"]).upper()
                                 if cur == "INR" and "." not in sym_x:
                                     sym_x += ".NS"
-                                qty = num(r["Qty"]) or core.equal_weight_qty(eq_now, slots, fill)
+                                qty = num(r["Qty"]) or core.equal_weight_qty(eq_now, slots, fill, QTY_DP.get(cur, 0))
                                 data["lots"].append({"id": core.new_lot_id(), "portfolio": pid, "symbol": sym_x,
                                                      "name": sym_x.split(".")[0], "entry_date": d_exec.isoformat(),
                                                      "entry_price": fill, "qty": qty, "exit_date": None,
@@ -904,7 +906,7 @@ if editing:
             d_in = c[2].date_input("Entry date", value=date.today())
             c = st.columns([2, 2, 3])
             price_in = c[0].number_input("Entry price", min_value=0.0, value=0.0, step=0.05, format="%.2f")
-            ew = core.equal_weight_qty(equity_now, slots, price_in)
+            ew = core.equal_weight_qty(equity_now, slots, price_in, QTY_DP.get(cur, 0))
             override = c[1].checkbox("Override quantity", help=f"Default is equal weight: portfolio value ÷ {slots} slots.")
             qty_in = c[1].number_input("Quantity", min_value=0.0, value=float(ew), step=1.0) if override else ew
             if price_in > 0:

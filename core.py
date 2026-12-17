@@ -330,7 +330,10 @@ def monthly_returns(eq: pd.DataFrame, capital: float) -> pd.DataFrame:
     return piv
 
 
-def equal_weight_qty(equity_now: float, slots: int, price: float) -> float:
+def equal_weight_qty(equity_now: float, slots: int, price: float, decimals: int = 0) -> float:
+    """Shares for one equal-weight slot, rounded down. decimals=2 for markets
+    that trade fractional shares (the US portfolio)."""
     if not price or price <= 0 or not slots:
         return 0.0
-    return float(math.floor(equity_now / slots / price))
+    f = 10 ** decimals
+    return float(math.floor(equity_now / slots / price * f) / f)
