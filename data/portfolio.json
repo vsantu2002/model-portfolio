@@ -83,20 +83,21 @@
    "app_url": "https://alpha-mi20.streamlit.app/",
    "telegram_chat_id": -1002707776358,
    "telegram_chat_title": "10X Club in 10Y",
-   "plan": {
-    "items": [
+   "plan": null,
+   "last_execution": {
+    "date": "2026-12-18",
+    "exits": [
      {
-      "id": "4ecb7e4b8e",
-      "action": "exit",
       "symbol": "CMG",
-      "name": "Chipotle",
-      "lot_id": "e82725dc10",
-      "note": null,
-      "ref_price": null
+      "price": 35.38,
+      "qty": 131.24,
+      "pnl_pct": -7.139107611548557
      }
     ],
-    "published": null,
-    "published_at": null
+    "entries": [],
+    "replaced": [],
+    "skipped": [],
+    "sent_at": null
    }
   }
  },
@@ -2629,8 +2630,8 @@
    "entry_date": "2026-12-01",
    "entry_price": 38.1,
    "qty": 131.24,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-18",
+   "exit_price": 35.38,
    "commission": 0.0,
    "manual_price": null,
    "comment": null
