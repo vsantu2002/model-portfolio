@@ -82,7 +82,22 @@
    },
    "app_url": "https://alpha-mi20.streamlit.app/",
    "telegram_chat_id": -1002707776358,
-   "telegram_chat_title": "10X Club in 10Y"
+   "telegram_chat_title": "10X Club in 10Y",
+   "plan": {
+    "items": [
+     {
+      "id": "4ecb7e4b8e",
+      "action": "exit",
+      "symbol": "CMG",
+      "name": "Chipotle",
+      "lot_id": "e82725dc10",
+      "note": null,
+      "ref_price": null
+     }
+    ],
+    "published": null,
+    "published_at": null
+   }
   }
  },
  "lots": [
