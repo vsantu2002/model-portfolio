@@ -69,8 +69,63 @@
       "ref_price": 2187.0
      }
     ],
-    "published": null,
-    "published_at": null
+    "published": [
+     {
+      "id": "a2a76b786e",
+      "action": "exit",
+      "symbol": "RAYMOND.NS",
+      "name": "Raymond Ltd",
+      "lot_id": "7dbc0badea",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "0dc80b0a65",
+      "action": "exit",
+      "symbol": "OPTIEMUS.NS",
+      "name": "OPTIEMUS",
+      "lot_id": "bc71ff2a3b",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "56babe7d64",
+      "action": "exit",
+      "symbol": "TANLA.NS",
+      "name": "TANLA",
+      "lot_id": "9fe9a38959",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "2e8774b70c",
+      "action": "entry",
+      "symbol": "AEGISLOG.NS",
+      "name": "AEGISLOG",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 1571.6
+     },
+     {
+      "id": "4155dea35e",
+      "action": "entry",
+      "symbol": "PGIL.NS",
+      "name": "PGIL",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 1729.0
+     },
+     {
+      "id": "06639bc501",
+      "action": "entry",
+      "symbol": "SAILIFE.NS",
+      "name": "SAILIFE",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 2187.0
+     }
+    ],
+    "published_at": "23 Dec 2026 14:41"
    },
    "last_execution": {
     "date": "2026-12-17",
