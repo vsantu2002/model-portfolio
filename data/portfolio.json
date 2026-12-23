@@ -40,6 +40,15 @@
       "lot_id": "9fe9a38959",
       "note": null,
       "ref_price": null
+     },
+     {
+      "id": "2e8774b70c",
+      "action": "entry",
+      "symbol": "AEGISLOG.NS",
+      "name": "AEGISLOG",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 1571.6
      }
     ],
     "published": null,
