@@ -12,7 +12,39 @@
    },
    "telegram_chat_id": -1002707776358,
    "telegram_chat_title": "10X Club in 10Y",
-   "plan": null,
+   "plan": {
+    "items": [
+     {
+      "id": "a2a76b786e",
+      "action": "exit",
+      "symbol": "RAYMOND.NS",
+      "name": "Raymond Ltd",
+      "lot_id": "7dbc0badea",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "0dc80b0a65",
+      "action": "exit",
+      "symbol": "OPTIEMUS.NS",
+      "name": "OPTIEMUS",
+      "lot_id": "bc71ff2a3b",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "56babe7d64",
+      "action": "exit",
+      "symbol": "TANLA.NS",
+      "name": "TANLA",
+      "lot_id": "9fe9a38959",
+      "note": null,
+      "ref_price": null
+     }
+    ],
+    "published": null,
+    "published_at": null
+   },
    "last_execution": {
     "date": "2026-12-17",
     "exits": [
