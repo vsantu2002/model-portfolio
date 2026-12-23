@@ -58,6 +58,15 @@
       "lot_id": null,
       "note": null,
       "ref_price": 1729.0
+     },
+     {
+      "id": "06639bc501",
+      "action": "entry",
+      "symbol": "SAILIFE.NS",
+      "name": "SAILIFE",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 2187.0
      }
     ],
     "published": null,
