@@ -49,6 +49,15 @@
       "lot_id": null,
       "note": null,
       "ref_price": 1571.6
+     },
+     {
+      "id": "4155dea35e",
+      "action": "entry",
+      "symbol": "PGIL.NS",
+      "name": "PGIL",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 1729.0
      }
     ],
     "published": null,
