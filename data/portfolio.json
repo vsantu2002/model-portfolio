@@ -8,7 +8,6 @@
    "benchmarks": {
     "Nifty 50": "^NSEI",
     "Nifty 500": "^CRSLDX",
-    "Nifty Smallcap 250": "NIFTYSMLCAP250.NS",
     "Nifty Microcap 250": "NIFTYMICROCAP250.NS"
    },
    "telegram_chat_id": -1002707776358,
