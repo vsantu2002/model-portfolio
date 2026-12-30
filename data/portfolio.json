@@ -31,6 +31,24 @@
       "lot_id": "41b7171ce1",
       "note": null,
       "ref_price": null
+     },
+     {
+      "id": "6c495411c9",
+      "action": "entry",
+      "symbol": "BSE.NS",
+      "name": "BSE",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 3966.0
+     },
+     {
+      "id": "fd97e9bb20",
+      "action": "entry",
+      "symbol": "ETERNAL.NS",
+      "name": "ETERNAL",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 413.5
      }
     ],
     "published": null,
