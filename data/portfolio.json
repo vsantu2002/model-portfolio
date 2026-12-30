@@ -31,6 +31,15 @@
       "lot_id": "41b7171ce1",
       "note": null,
       "ref_price": null
+     },
+     {
+      "id": "e0b042db0f",
+      "action": "entry",
+      "symbol": "BSE.NS",
+      "name": "BSE",
+      "lot_id": null,
+      "note": null,
+      "ref_price": 3966.0
      }
     ],
     "published": null,
