@@ -12,7 +12,30 @@
    },
    "telegram_chat_id": -1002707776358,
    "telegram_chat_title": "10X Club in 10Y",
-   "plan": null,
+   "plan": {
+    "items": [
+     {
+      "id": "4cb48e50e4",
+      "action": "exit",
+      "symbol": "CUPID.NS",
+      "name": "Cupid Ltd",
+      "lot_id": "c18555928a",
+      "note": null,
+      "ref_price": null
+     },
+     {
+      "id": "aec628e168",
+      "action": "exit",
+      "symbol": "TFCILTD.NS",
+      "name": "Tourism Finance Corp of India Ltd",
+      "lot_id": "41b7171ce1",
+      "note": null,
+      "ref_price": null
+     }
+    ],
+    "published": null,
+    "published_at": null
+   },
    "last_execution": {
     "date": "2026-12-24",
     "exits": [
