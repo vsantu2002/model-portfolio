@@ -75,12 +75,22 @@ def save_data(data: dict, version, message: str) -> bool:
     return True
 
 
-PRICE_CACHE_VERSION = 2   # bump whenever fetch_closes' return shape changes
+PRICE_CACHE_VERSION = 3   # bump whenever fetch_closes' return shape changes
 
 
 @st.cache_data(ttl=4 * 3600, show_spinner="Fetching prices…")
 def _cached_closes(tickers: tuple, start: str, seed: tuple, version: int, slot: str = ""):
-    return prices.fetch_closes(list(tickers), start, dict(seed))
+    return prices.fetch_closes(list(tickers), start, dict(seed), ae_source=_ae_source())
+
+
+def _ae_source():
+    """Where AE:<index> benchmark closes come from: the exported CSV in the
+    GitHub repo (raw file, public repo), else the local copy."""
+    repo, branch = _secret("github", "repo"), _secret("github", "branch", "main")
+    local = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "bench", "ae_indices.csv")
+    if repo:
+        return f"https://raw.githubusercontent.com/{repo}/{branch}/data/bench/ae_indices.csv"
+    return local if os.path.exists(local) else None
 
 
 def _market_slot(currency: str) -> str:
@@ -1012,7 +1022,8 @@ if editing:
                 cur_new = c[1].selectbox("Currency", ["INR", "USD"], index=["INR", "USD"].index(cur))
                 cap_new = c[2].number_input("Starting capital", min_value=1.0, value=capital, step=100000.0)
                 slots_new = c[3].number_input("Equal-weight slots", min_value=1, value=slots, step=1)
-                st.markdown("**Benchmarks** (yfinance tickers)")
+                st.markdown("**Benchmarks** (yfinance tickers, or `AE:<index>` for Alpha Engine data, "
+                            "e.g. `AE:NIFTY_MICROCAP_250`)")
                 bdf = pd.DataFrame({"label": list(benchmarks.keys()), "ticker": list(benchmarks.values())})
                 bed = st.data_editor(bdf, num_rows="dynamic", hide_index=True, key="bench_editor",
                                      column_config={"label": "Label", "ticker": "Ticker"})

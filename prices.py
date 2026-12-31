@@ -9,6 +9,10 @@ Closes are unadjusted for dividends (auto_adjust=False) so they line up with
 the prices actually paid. If Yahoo returns nothing for a stock, the app falls
 back to that lot's manual price (editable in the UI), then its entry price.
 
+Benchmarks written "AE:<index_id>" (e.g. AE:NIFTY_MICROCAP_250) are not on
+Yahoo: they come from data/bench/ae_indices.csv, which a daily job on the
+Studio exports from the Alpha Engine's index_prices table and pushes here.
+
 PRICE_SOURCE=mock (env var) swaps in a deterministic random walk -- only for
 testing the app where Yahoo is unreachable.
 """
@@ -79,12 +83,44 @@ def _mock(tickers: list[str], start: str, seed_prices: dict):
     return closes, splits
 
 
-def fetch_closes(tickers: list[str], start: str, seed_prices: dict | None = None):
+AE_PREFIX = "AE:"
+
+
+def _ae_closes(ids: list[str], start: str, source: str | None) -> pd.DataFrame:
+    """Closes for AE:<index_id> tickers from the exported CSV (a URL or a path).
+    Columns come back as the full "AE:..." ticker."""
+    if not ids or not source:
+        return pd.DataFrame()
+    try:
+        df = pd.read_csv(source, parse_dates=["date"]).set_index("date").sort_index()
+    except Exception:
+        return pd.DataFrame()
+    cols = [i for i in ids if i in df.columns]
+    out = df.loc[df.index >= pd.Timestamp(start), cols].apply(pd.to_numeric, errors="coerce")
+    out.columns = [AE_PREFIX + c for c in cols]
+    return out.dropna(how="all")
+
+
+def fetch_closes(tickers: list[str], start: str, seed_prices: dict | None = None, ae_source: str | None = None):
     """Returns (closes, splits, missing): one column per requested ticker."""
     tickers = sorted(set(t for t in tickers if t))
+    ae = [t for t in tickers if t.startswith(AE_PREFIX)]
+    tickers = [t for t in tickers if not t.startswith(AE_PREFIX)]
     if os.environ.get("PRICE_SOURCE") == "mock":
-        closes, splits = _mock(tickers, start, seed_prices or {})
+        closes, splits = _mock(tickers + ae, start, seed_prices or {})
         return closes, splits, []
+    closes, splits, missing = _fetch_yahoo(tickers, start)
+    if ae:
+        aec = _ae_closes([t[len(AE_PREFIX):] for t in ae], start, ae_source)
+        if not aec.empty:
+            closes = aec if closes.empty else closes.join(aec, how="outer")
+        missing += [t for t in ae if t not in closes.columns or closes[t].dropna().empty]
+    return closes, splits, missing
+
+
+def _fetch_yahoo(tickers: list[str], start: str):
+    if not tickers:
+        return pd.DataFrame(), pd.DataFrame(), []
     closes, splits = _download(tickers, start)
     missing = [t for t in tickers if t not in closes.columns or closes[t].dropna().empty]
     retry = {t: _alternate(t) for t in missing if _alternate(t)}
