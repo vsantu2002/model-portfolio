@@ -12,127 +12,38 @@
    },
    "telegram_chat_id": -1002707776358,
    "telegram_chat_title": "10X Club in 10Y",
-   "plan": {
-    "items": [
-     {
-      "id": "4cb48e50e4",
-      "action": "exit",
-      "symbol": "CUPID.NS",
-      "name": "Cupid Ltd",
-      "lot_id": "c18555928a",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "aec628e168",
-      "action": "exit",
-      "symbol": "TFCILTD.NS",
-      "name": "Tourism Finance Corp of India Ltd",
-      "lot_id": "41b7171ce1",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "6c495411c9",
-      "action": "entry",
-      "symbol": "BSE.NS",
-      "name": "BSE",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 3966.0
-     },
-     {
-      "id": "fd97e9bb20",
-      "action": "entry",
-      "symbol": "ETERNAL.NS",
-      "name": "ETERNAL",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 413.5
-     }
-    ],
-    "published": [
-     {
-      "id": "4cb48e50e4",
-      "action": "exit",
-      "symbol": "CUPID.NS",
-      "name": "Cupid Ltd",
-      "lot_id": "c18555928a",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "aec628e168",
-      "action": "exit",
-      "symbol": "TFCILTD.NS",
-      "name": "Tourism Finance Corp of India Ltd",
-      "lot_id": "41b7171ce1",
-      "note": null,
-      "ref_price": null
-     },
-     {
-      "id": "6c495411c9",
-      "action": "entry",
-      "symbol": "BSE.NS",
-      "name": "BSE",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 3966.0
-     },
-     {
-      "id": "fd97e9bb20",
-      "action": "entry",
-      "symbol": "ETERNAL.NS",
-      "name": "ETERNAL",
-      "lot_id": null,
-      "note": null,
-      "ref_price": 413.5
-     }
-    ],
-    "published_at": "30 Dec 2026 15:51"
-   },
+   "plan": null,
    "last_execution": {
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "exits": [
      {
-      "symbol": "RAYMOND.NS",
-      "price": 1097.6,
-      "qty": 102.0,
-      "pnl_pct": 11.880128433820891
+      "symbol": "CUPID.NS",
+      "price": 291.0,
+      "qty": 614.0,
+      "pnl_pct": 78.52760736196318
      },
      {
-      "symbol": "OPTIEMUS.NS",
-      "price": 737.3,
-      "qty": 130.0,
-      "pnl_pct": -4.525736484299136
-     },
-     {
-      "symbol": "TANLA.NS",
-      "price": 544.45,
-      "qty": 148.0,
-      "pnl_pct": -19.19109461966604
+      "symbol": "TFCILTD.NS",
+      "price": 126.8,
+      "qty": 763.0,
+      "pnl_pct": -3.2873159942033547
      }
     ],
     "entries": [
      {
-      "symbol": "AEGISLOG.NS",
-      "price": 1561.0,
-      "qty": 64.0
+      "symbol": "BSE.NS",
+      "price": 4014.0,
+      "qty": 25.0
      },
      {
-      "symbol": "PGIL.NS",
-      "price": 1728.0,
-      "qty": 58.0
-     },
-     {
-      "symbol": "SAILIFE.NS",
-      "price": 2221.0,
-      "qty": 45.0
+      "symbol": "ETERNAL.NS",
+      "price": 409.0,
+      "qty": 245.0
      }
     ],
     "replaced": [],
     "skipped": [],
-    "sent_at": "24 Dec 2026 09:49"
+    "sent_at": null
    },
    "app_url": "https://alpha-mi20.streamlit.app/",
    "last_no_change": "09 Dec 2026 16:10"
@@ -345,8 +256,8 @@
    "entry_date": "2026-08-20",
    "entry_price": 131.11,
    "qty": 763.0,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-31",
+   "exit_price": 126.8,
    "commission": 0.0,
    "manual_price": null,
    "comment": ""
@@ -723,8 +634,8 @@
    "entry_date": "2026-06-18",
    "entry_price": 163.0,
    "qty": 614.0,
-   "exit_date": null,
-   "exit_price": null,
+   "exit_date": "2026-12-31",
+   "exit_price": 291.0,
    "commission": 0.0,
    "manual_price": null,
    "comment": ""
@@ -2935,6 +2846,34 @@
    "entry_date": "2026-12-24",
    "entry_price": 2221.0,
    "qty": 45.0,
+   "exit_date": null,
+   "exit_price": null,
+   "commission": 0.0,
+   "manual_price": null,
+   "comment": null
+  },
+  {
+   "id": "f7d95a8638",
+   "portfolio": "Mi20",
+   "symbol": "BSE.NS",
+   "name": "BSE",
+   "entry_date": "2026-12-31",
+   "entry_price": 4014.0,
+   "qty": 25.0,
+   "exit_date": null,
+   "exit_price": null,
+   "commission": 0.0,
+   "manual_price": null,
+   "comment": null
+  },
+  {
+   "id": "4d2e5bb00a",
+   "portfolio": "Mi20",
+   "symbol": "ETERNAL.NS",
+   "name": "ETERNAL",
+   "entry_date": "2026-12-31",
+   "entry_price": 409.0,
+   "qty": 245.0,
    "exit_date": null,
    "exit_price": null,
    "commission": 0.0,
