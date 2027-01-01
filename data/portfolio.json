@@ -8,7 +8,7 @@
    "benchmarks": {
     "Nifty 50": "^NSEI",
     "Nifty 500": "^CRSLDX",
-    "NIFTY_MICROCAP_250": "AE:NIFTY_MICROCAP_250"
+    "NIFTY_MIDSMALLCAP_400": "AE:NIFTY_MIDSMALLCAP_400"
    },
    "telegram_chat_id": -1002707776358,
    "telegram_chat_title": "10X Club in 10Y",
